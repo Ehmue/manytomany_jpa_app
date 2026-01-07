@@ -1,0 +1,15 @@
+url					mapping				method			page
+/					get					homepage		index.html
+/student			get					student			student.html
+/student/create		get					createStudent	student-create.html
+/student/create		post				createStudent	stuudent.html
+/student/edit		get					editForm 	 	student-edit.html
+/student/edit		post				editProcess 	student.html
+/student/delete		get					deleteStudent	student.html
+
+/course				get					course			course.html
+/course/create		get					createCourse	course-create.html
+/course/create		post				createCourse	course.html
+/course/edit		get					editForm		course-edit.html
+/course/edit		post				editProcess		course.html
+/course/delete		get					deleteCourse	course.html
